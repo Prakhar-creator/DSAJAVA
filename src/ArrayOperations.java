@@ -1,0 +1,45 @@
+import java.util.Arrays;
+
+public class ArrayOperations {
+
+    int larelem(int b[]) {
+        int max = 0;
+        for (int i = 0; i < b.length; i++) {
+            if (b[i] > max) {
+                max = b[i];
+            }
+        }
+        return max;
+    }
+
+    int smalelem(int b[]) {
+        int min = b[0];
+        for (int i = 0; i < b.length; i++) {
+            if (b[i] < min) {
+                min = b[i];
+            }
+        }
+        return min;
+    }
+
+    int[] Bubblesortarray(int b[]) {
+        for (int i = 0; i < b.length - 1; i++) {
+            for (int j = 0; j < b.length - 1 - i; j++) {
+                if (b[j] > b[j + 1]) {
+                    int t = b[j];
+                    b[j] = b[j + 1];
+                    b[j + 1] = t;
+                }
+            }
+        }
+        return b;
+    }
+
+    public static void main(String[] args) {
+        int a [] = {3,6,8,10,2};
+        ArrayOperations ao = new ArrayOperations();
+        System.out.println(ao.larelem(a));
+        System.out.println(ao.smalelem(a));
+        System.out.println(Arrays.toString(ao.Bubblesortarray(a)));
+    }
+}
