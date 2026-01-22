@@ -34,6 +34,38 @@ public class ArrayOperations {
         }
         return b;
     }
+    int nthmax(int n, int b[]){
+        for(int i=0;i<b.length;i++) {
+            if (b[i]> n) {
+                n = b[i];
+                return n;
+            }
+
+        }
+        return 0;
+    }
+
+    int kthsearch(int s,int b[]){
+        int f=0;
+       for(int i=0;i<b.length;i++){
+           if(b[i]==s){
+               f=i;
+               return f;
+            }
+        }
+          return 0;
+    }
+
+    int minele(int b[]){
+        int min=b[0];
+        for(int i=0;i<b.length;i++){
+            if(min>b[i]){
+                min=b[i];
+                return min;
+            }
+        }
+        return 0;
+    }
 
     public static void main(String[] args) {
         int a [] = {3,6,8,10,2};
@@ -41,5 +73,8 @@ public class ArrayOperations {
         System.out.println(ao.larelem(a));
         System.out.println(ao.smalelem(a));
         System.out.println(Arrays.toString(ao.Bubblesortarray(a)));
+        System.out.println(ao.nthmax(5,a));
+        System.out.println(ao.kthsearch(8,a));
+        System.out.println(ao.minele(a));
     }
 }
