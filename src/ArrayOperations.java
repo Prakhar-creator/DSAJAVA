@@ -67,6 +67,30 @@ public class ArrayOperations {
         return 0;
     }
 
+    int sumele(int b[]){
+        int s=0;
+        for(int i=0;i<b.length;i++){
+            s=s+b[i];
+            return s;
+        }
+        return 0;
+    }
+
+    int countevenodd(int b[]){
+        int e=0,o=0;
+        for(int i=0;i<b.length;i++){
+            if(b[i]%2==0){
+                e=e+1;
+                return e;
+            }
+            else {
+                o=o+1;
+                return o;
+            }
+        }
+        return 0;
+    }
+
     public static void main(String[] args) {
         int a [] = {3,6,8,10,2};
         ArrayOperations ao = new ArrayOperations();
@@ -76,5 +100,7 @@ public class ArrayOperations {
         System.out.println(ao.nthmax(5,a));
         System.out.println(ao.kthsearch(8,a));
         System.out.println(ao.minele(a));
+        System.out.println(ao.sumele(a));
+        System.out.println("total count ="+ (ao.countevenodd(a)));
     }
 }
