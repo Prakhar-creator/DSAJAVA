@@ -90,6 +90,12 @@ public class ArrayOperations {
         }
         return 0;
     }
+    String reversearray(int[] b){
+        for(int i=b.length-1;i>=0;i--){
+         return b[i]+" ";
+        }
+        return null;
+    }
 
     public static void main(String[] args) {
         int a [] = {3,6,8,10,2};
@@ -102,5 +108,6 @@ public class ArrayOperations {
         System.out.println(ao.minele(a));
         System.out.println(ao.sumele(a));
         System.out.println("total count ="+ (ao.countevenodd(a)));
+        System.out.print(ao.reversearray(a));
     }
 }
